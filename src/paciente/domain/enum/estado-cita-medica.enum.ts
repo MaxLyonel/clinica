@@ -1,0 +1,9 @@
+
+
+
+export enum EstadoCitaMedicaEnum {
+  CANCELADO = 'CANCELADO',
+  REPROGRAMADO = 'REPROGRAMADO',
+  REALIZADO = 'REALIZADO',
+  RESERVADO = 'RESERVADO'
+}
